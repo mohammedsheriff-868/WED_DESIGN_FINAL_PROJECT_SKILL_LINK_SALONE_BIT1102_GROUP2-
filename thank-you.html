@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank You - SkillLink Salone</title>
+  <meta name="description" content="Confirmation page after submitting a form to SkillLink Salone.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages/thank-you.css">
+</head>
+<body class="page-thanks" data-page="">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+    <button class="burger" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li><a href="services.html" data-nav="services">Services</a></li>
+        <li><a href="find-artisan.html" data-nav="find">Find an Artisan</a></li>
+        <li><a href="join.html" data-nav="join">Join</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <header class="page-hero">
+    <img class="ph-bg" src="images/hero.jpg" alt="A busy street scene, representing the next step of your request" loading="lazy" decoding="async">
+    <div class="wrap page-hero-text">
+      <h1>Thank you</h1>
+      <p>Your form reached us safely. Here is what happens next.</p>
+    </div>
+  </header>
+  <nav class="crumbs wrap" aria-label="Breadcrumb">
+    <ol><li><a href="index.html">Home</a></li><li aria-current="page">Thank You</li></ol>
+  </nav>
+
+  <!-- Next steps differ slightly per form type, so both lists are given. -->
+  <section>
+    <div class="wrap grid grid-2">
+      <div>
+        <h2>If you sent an artisan request</h2>
+        <ol>
+          <li>Keep your phone nearby. The artisan contacts you on the number you entered, usually within a day.</li>
+          <li>Agree the job, the price and the start date in writing before any payment.</li>
+          <li>Save the artisan in your favourites so you can reach the same person again.</li>
+        </ol>
+        <a class="btn" href="find-artisan.html">Browse more artisans</a>
+      </div>
+      <div>
+        <h2>If you applied to be listed</h2>
+        <ol>
+          <li>We review your application and check your references or past-work photos.</li>
+          <li>If everything checks out, your profile goes live and we message you the link.</li>
+          <li>Update your price guide any time through the contact page.</li>
+        </ol>
+        <a class="btn btn-2" href="how-it-works.html">How the process works</a>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="alert reveal">
+        <p><strong>Project demo note:</strong> on Netlify, submissions are stored in the site's Forms panel. In the local preview this page simply confirms that validation passed.</p>
+      </div>
+      <p>Meanwhile, the safety tips page is worth a read before any job starts.</p>
+      <a class="btn btn-ghost" href="safety-tips.html">Read safety tips</a>
+      <p><a class="back-link" href="index.html">&larr; Back to home</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand light" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+      <p>Connecting households, students and small businesses in Sierra Leone with trusted local artisans.</p>
+      <p class="sample-note">Student project: listings, prices, ratings and phone numbers are sample data.</p>
+    </div>
+    <nav aria-label="Services footer">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">All services</a></li>
+        <li><a href="service-electrical.html">Electrical</a></li>
+        <li><a href="service-plumbing.html">Plumbing</a></li>
+        <li><a href="service-carpentry.html">Carpentry</a></li>
+        <li><a href="service-tailoring.html">Tailoring</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Learn footer">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="safety-tips.html">Safety tips</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Artisan footer">
+      <h4>For artisans</h4>
+      <ul>
+        <li><a href="join.html">Join as an artisan</a></li>
+        <li><a href="find-artisan.html">Find an artisan</a></li>
+        <li><a href="saved.html">Saved artisans</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-note">
+    <p>Built with HTML, CSS and JavaScript only. Photos are used under the Unsplash License; see the <a href="images/credits.md">photo credits</a>.</p>
+    <p>&copy; <span id="year"></span> SkillLink Salone, final year web design project.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><img src="images/icon-arrow-up.jpg" alt="" width="20" height="20"></button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
