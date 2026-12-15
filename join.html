@@ -1,0 +1,187 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join as an Artisan - SkillLink Salone</title>
+  <meta name="description" content="Artisans in Sierra Leone can apply for a free SkillLink Salone listing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages/join.css">
+</head>
+<body class="page-join" data-page="join">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+    <button class="burger" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li><a href="services.html" data-nav="services">Services</a></li>
+        <li><a href="find-artisan.html" data-nav="find">Find an Artisan</a></li>
+        <li><a href="join.html" data-nav="join">Join</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <header class="page-hero">
+    <img class="ph-bg" src="images/header-carpentry.jpg" alt="Woodworking tools on a workbench in a sunlit workshop" loading="lazy" decoding="async">
+    <div class="wrap page-hero-text">
+      <h1>Join as an artisan</h1>
+      <p>A free listing for electricians, plumbers, carpenters and tailors anywhere in Sierra Leone.</p>
+    </div>
+  </header>
+  <nav class="crumbs wrap" aria-label="Breadcrumb">
+    <ol><li><a href="index.html">Home</a></li><li aria-current="page">Join</li></ol>
+  </nav>
+
+  <section>
+    <div class="wrap grid grid-2">
+
+      <!-- What artisans get out of a listing. -->
+      <div>
+        <h2>Why list with us</h2>
+        <ul>
+          <li><strong>Free:</strong> no listing fee, no commission on your jobs.</li>
+          <li><strong>Local:</strong> customers filter by district, so enquiries come from your own area.</li>
+          <li><strong>Direct:</strong> customers reach you on your own WhatsApp number; we never sit in the middle.</li>
+          <li><strong>Light:</strong> your profile is a simple page that loads on the slowest phone.</li>
+        </ul>
+        <h2>What we check</h2>
+        <p class="muted">Before a listing goes live we ask for your trade references or evidence of past work, and we confirm the district you work from. Listings that cannot be checked are not published.</p>
+        <div class="alert reveal">
+          <p><strong>Sample form:</strong> submissions are collected with Netlify Forms for the project demo. No real artisan accounts are created.</p>
+        </div>
+      </div>
+
+      <!-- Netlify form: name and hidden form-name let Netlify store entries. -->
+      <form class="form" name="artisan-application" method="POST" action="/" data-netlify="true" data-validate novalidate>
+        <input type="hidden" name="form-name" value="artisan-application">
+        <h2>Artisan application</h2>
+
+        <div class="field">
+          <label for="jName">Full name</label>
+          <input id="jName" name="full_name" type="text" required data-label="Full name" autocomplete="name">
+          <p class="err" id="jName-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="jService">Main service</label>
+          <select id="jService" name="service" required data-label="Main service">
+            <option value="">Choose a service</option>
+            <option value="electrical">Electrical</option>
+            <option value="plumbing">Plumbing</option>
+            <option value="carpentry">Carpentry</option>
+            <option value="tailoring">Tailoring</option>
+          </select>
+          <p class="err" id="jService-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="jDistrict">District you work from</label>
+          <select id="jDistrict" name="district" required data-label="District">
+            <option value="">Choose a district</option>
+            <option>Western Area</option>
+            <option>Bo</option>
+            <option>Kenema</option>
+            <option>Makeni</option>
+            <option>Kono</option>
+          </select>
+          <p class="err" id="jDistrict-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="jTown">Town or neighbourhood</label>
+          <input id="jTown" name="town" type="text" required data-label="Town or neighbourhood">
+          <p class="err" id="jTown-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="jPhone">Phone number</label>
+          <input id="jPhone" name="phone" type="tel" required data-phone="sl" data-label="Phone number" placeholder="+232 76 123456" autocomplete="tel">
+          <p class="hint">Sierra Leone format, for example +232 76 123456.</p>
+          <p class="err" id="jPhone-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="jEmail">Email (optional)</label>
+          <input id="jEmail" name="email" type="email" data-label="Email">
+          <p class="err" id="jEmail-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="jYears">Years of experience</label>
+          <input id="jYears" name="years_experience" type="number" min="0" max="70" data-label="Years of experience">
+          <p class="err" id="jYears-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="jAbout">Tell customers about your work</label>
+          <textarea id="jAbout" name="about" required data-label="Your work description" data-min="20" data-max="500" placeholder="The jobs you do best, the areas you serve, and a rough price guide."></textarea>
+          <p class="hint">Between 20 and 500 characters.</p>
+          <p class="err" id="jAbout-error"></p>
+        </div>
+
+        <button class="btn" type="submit">Submit application</button>
+      </form>
+    </div>
+    <p class="wrap"><a class="back-link" href="index.html">&larr; Back to home</a></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand light" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+      <p>Connecting households, students and small businesses in Sierra Leone with trusted local artisans.</p>
+      <p class="sample-note">Student project: listings, prices, ratings and phone numbers are sample data.</p>
+    </div>
+    <nav aria-label="Services footer">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">All services</a></li>
+        <li><a href="service-electrical.html">Electrical</a></li>
+        <li><a href="service-plumbing.html">Plumbing</a></li>
+        <li><a href="service-carpentry.html">Carpentry</a></li>
+        <li><a href="service-tailoring.html">Tailoring</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Learn footer">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="safety-tips.html">Safety tips</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Artisan footer">
+      <h4>For artisans</h4>
+      <ul>
+        <li><a href="join.html">Join as an artisan</a></li>
+        <li><a href="find-artisan.html">Find an artisan</a></li>
+        <li><a href="saved.html">Saved artisans</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-note">
+    <p>Built with HTML, CSS and JavaScript only. Photos are used under the Unsplash License; see the <a href="images/credits.md">photo credits</a>.</p>
+    <p>&copy; <span id="year"></span> SkillLink Salone, final year web design project.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><img src="images/icon-arrow-up.jpg" alt="" width="20" height="20"></button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
