@@ -1,0 +1,14 @@
+/* Artisan profile page styles - loaded only by profile.html. */
+
+/* Profile facts sit close under the name. */
+.page-profile h2 { margin-bottom: .3rem; }
+.page-profile .muted { margin-bottom: .6rem; }
+
+/* Work gallery keeps tidy square-ish tiles across breakpoints. */
+.page-profile .gallery { margin-top: .75rem; }
+.page-profile .gallery img { margin-bottom: 1rem; }
+
+/* Contact row and the editable request summary get a little more room. */
+.page-profile .row { margin: 1rem 0; }
+.page-profile .form textarea { min-height: 150px; }
+.page-profile .form h2 { margin-bottom: 1rem; }

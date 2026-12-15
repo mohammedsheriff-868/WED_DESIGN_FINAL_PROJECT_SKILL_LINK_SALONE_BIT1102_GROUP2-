@@ -1,0 +1,10 @@
+/* Electrical service page styles - loaded only by service-electrical.html. */
+
+/* Set this page's accent colour, used by headings, overlays and buttons. */
+body.svc-electrical { --acc: var(--acc-electrical); }
+
+/* Amber glow behind the request button. */
+.page-electrical .btn-2 { box-shadow: 0 8px 20px rgba(245, 158, 11, .35); }
+
+/* Gallery tiles keep a 4:3 crop on every screen size. */
+.page-electrical .gallery img { aspect-ratio: 4 / 3; object-fit: cover; }

@@ -1,0 +1,214 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillLink Salone - find trusted artisans in Sierra Leone</title>
+  <meta name="description" content="SkillLink Salone helps households, students and small businesses in Sierra Leone find electricians, plumbers, carpenters and tailors.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body class="page-home" data-page="home">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+    <button class="burger" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li><a href="services.html" data-nav="services">Services</a></li>
+        <li><a href="find-artisan.html" data-nav="find">Find an Artisan</a></li>
+        <li><a href="join.html" data-nav="join">Join</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero: real photo background with a blue/green colour overlay. -->
+  <section class="hero">
+    <img class="hero-bg" src="images/hero.jpg" alt="A busy street scene with buildings and people in Sierra Leone" decoding="async">
+    <div class="wrap">
+      <h1>Trusted hands, close to home</h1>
+      <p class="lead">Find electricians, plumbers, carpenters and tailors across Sierra Leone. Search by service and district, then contact the artisan directly. No app download, no big data bundle.</p>
+
+      <!-- Hero search: a plain GET form, so it works even without JavaScript. -->
+      <form class="form" method="get" action="find-artisan.html" aria-label="Search for an artisan">
+        <div class="grid grid-2">
+          <div class="field">
+            <label for="heroService">Service needed</label>
+            <select id="heroService" name="service">
+              <option value="all">Any service</option>
+              <option value="electrical">Electrical</option>
+              <option value="plumbing">Plumbing</option>
+              <option value="carpentry">Carpentry</option>
+              <option value="tailoring">Tailoring</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="heroDistrict">District</label>
+            <select id="heroDistrict" name="district">
+              <option value="all">All districts</option>
+              <option>Western Area</option>
+              <option>Bo</option>
+              <option>Kenema</option>
+              <option>Makeni</option>
+              <option>Kono</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn btn-2" type="submit">Search artisans</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Quick figures. These are sample numbers, labelled honestly. -->
+  <section class="strip">
+    <div class="wrap">
+      <div class="grid grid-4 reveal">
+        <div class="card center"><h3>4</h3><p class="muted">service categories</p></div>
+        <div class="card center"><h3>5</h3><p class="muted">districts covered at launch</p></div>
+        <div class="card center"><h3>11</h3><p class="muted">sample listings in this demo</p></div>
+        <div class="card center"><h3>0 MB</h3><p class="muted">app download needed</p></div>
+      </div>
+      <p class="center muted">Sample figures shown for the project demo. No real usage statistics are claimed.</p>
+    </div>
+  </section>
+
+  <!-- Service cards: each links to its own service page. -->
+  <section>
+    <div class="wrap">
+      <h2>What do you need done?</h2>
+      <p class="muted">Choose a service to see typical jobs, prices to expect and artisans in your district.</p>
+      <div class="grid grid-4">
+        <article class="card svc-card reveal" style="--svc:var(--acc-electrical)">
+          <img class="svc-icon" src="images/icon-electrical.jpg" alt="Electrical service icon" width="54" height="54" loading="lazy">
+          <h3>Electrical</h3>
+          <p class="muted">Wiring, lighting, solar and generator repairs.</p>
+          <a class="btn btn-sm" href="service-electrical.html">Electrical work</a>
+        </article>
+        <article class="card svc-card reveal" style="--svc:var(--acc-plumbing)">
+          <img class="svc-icon" src="images/icon-plumbing.jpg" alt="Plumbing service icon" width="54" height="54" loading="lazy">
+          <h3>Plumbing</h3>
+          <p class="muted">Leaks, bathrooms, toilets and water tanks.</p>
+          <a class="btn btn-sm" href="service-plumbing.html">Plumbing work</a>
+        </article>
+        <article class="card svc-card reveal" style="--svc:var(--acc-carpentry)">
+          <img class="svc-icon" src="images/icon-carpentry.jpg" alt="Carpentry service icon" width="54" height="54" loading="lazy">
+          <h3>Carpentry</h3>
+          <p class="muted">Doors, furniture, roofing and repairs.</p>
+          <a class="btn btn-sm" href="service-carpentry.html">Carpentry work</a>
+        </article>
+        <article class="card svc-card reveal" style="--svc:var(--acc-tailoring)">
+          <img class="svc-icon" src="images/icon-tailoring.jpg" alt="Tailoring service icon" width="54" height="54" loading="lazy">
+          <h3>Tailoring</h3>
+          <p class="muted">Uniforms, lappa outfits and alterations.</p>
+          <a class="btn btn-sm" href="service-tailoring.html">Tailoring work</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three-step preview of How It Works; the full page has more detail. -->
+  <section class="strip">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="grid grid-3">
+        <article class="card reveal"><div class="step-num" aria-hidden="true">1</div><h3>Search</h3><p class="muted">Pick your service and district, or type what you need.</p></article>
+        <article class="card reveal"><div class="step-num" aria-hidden="true">2</div><h3>Compare</h3><p class="muted">See skills, experience and prices, and save your favourites.</p></article>
+        <article class="card reveal"><div class="step-num" aria-hidden="true">3</div><h3>Contact</h3><p class="muted">Message the artisan on WhatsApp or send a request form.</p></article>
+      </div>
+      <p><a class="btn" href="how-it-works.html">See all the steps</a></p>
+    </div>
+  </section>
+
+  <!-- Featured artisans are rendered from js/data.js into this container. -->
+  <section>
+    <div class="wrap">
+      <h2>Featured artisans</h2>
+      <p class="muted">A few of the listings on the platform. <span class="sample-note">Sample listings</span></p>
+      <div class="grid grid-3" data-artisans="featured"></div>
+      <p><a class="btn btn-ghost btn-sm" href="find-artisan.html">Browse all artisans</a></p>
+    </div>
+  </section>
+
+  <!-- Safety preview links to the full Safety Tips page. -->
+  <section class="strip">
+    <div class="wrap">
+      <h2>Hire safely</h2>
+      <div class="grid grid-3">
+        <article class="card reveal"><h3>Agree the price first</h3><p class="muted">Ask for a written or WhatsApp quote before work starts.</p></article>
+        <article class="card reveal"><h3>Pay in stages</h3><p class="muted">Materials first, balance only when the job is finished.</p></article>
+        <article class="card reveal"><h3>Keep records</h3><p class="muted">Save the artisan to your favourites so you can find them again.</p></article>
+      </div>
+      <p><a class="btn btn-2 btn-sm" href="safety-tips.html">Read all safety tips</a></p>
+    </div>
+  </section>
+
+  <!-- Closing call to action. -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>Are you an artisan?</h2>
+        <p>List your skills for free and reach customers in your district.</p>
+        <a class="btn btn-2" href="join.html">Apply to be listed</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand light" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+      <p>Connecting households, students and small businesses in Sierra Leone with trusted local artisans.</p>
+      <p class="sample-note">Student project: listings, prices, ratings and phone numbers are sample data.</p>
+    </div>
+    <nav aria-label="Services footer">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">All services</a></li>
+        <li><a href="service-electrical.html">Electrical</a></li>
+        <li><a href="service-plumbing.html">Plumbing</a></li>
+        <li><a href="service-carpentry.html">Carpentry</a></li>
+        <li><a href="service-tailoring.html">Tailoring</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Learn footer">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="safety-tips.html">Safety tips</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Artisan footer">
+      <h4>For artisans</h4>
+      <ul>
+        <li><a href="join.html">Join as an artisan</a></li>
+        <li><a href="find-artisan.html">Find an artisan</a></li>
+        <li><a href="saved.html">Saved artisans</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-note">
+    <p>Built with HTML, CSS and JavaScript only. Photos are used under the Unsplash License; see the <a href="images/credits.md">photo credits</a>.</p>
+    <p>&copy; <span id="year"></span> SkillLink Salone, final year web design project.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><img src="images/icon-arrow-up.jpg" alt="" width="20" height="20"></button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+/* Join page styles - loaded only by join.html. */
+
+/* Benefit and verification lists read cleanly with breathing room. */
+.page-join ul { padding-left: 1.2rem; }
+.page-join li { margin-bottom: .5rem; }
+
+/* The application form gets a heading of its own at the top of the panel. */
+.page-join form h2 { margin-bottom: 1rem; }
+
+/* Keep the two columns visually balanced on wide screens. */
+.page-join .grid > div:first-child { display: flex; flex-direction: column; }
+.page-join .grid > div:first-child .cta { margin-top: auto; }

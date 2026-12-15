@@ -1,0 +1,8 @@
+/* Thank You page styles - loaded only by thank-you.html. */
+
+/* Numbered next-steps lists are easy to follow on a small screen. */
+.page-thanks ol { padding-left: 1.3rem; }
+.page-thanks ol li { margin-bottom: .6rem; }
+.page-thanks .btn { margin-top: .5rem; }
+.page-thanks .alert { margin: 1.5rem 0; }
+.page-thanks .grid > div > .btn { margin-top: 1rem; }

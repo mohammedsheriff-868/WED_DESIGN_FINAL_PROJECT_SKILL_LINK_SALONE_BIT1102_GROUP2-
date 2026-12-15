@@ -1,0 +1,10 @@
+/* Plumbing service page styles - loaded only by service-plumbing.html. */
+
+/* Set this page's accent colour, used by headings, overlays and buttons. */
+body.svc-plumbing { --acc: var(--acc-plumbing); }
+
+/* Sky blue glow behind the request button. */
+.page-plumbing .btn-2 { box-shadow: 0 8px 20px rgba(47, 156, 235, .35); }
+
+/* Gallery tiles keep a 4:3 crop on every screen size. */
+.page-plumbing .gallery img { aspect-ratio: 4 / 3; object-fit: cover; }

@@ -1,0 +1,33 @@
+/* Home page styles - loaded only by index.html.
+   Every rule is scoped to .page-home so nothing here can affect other pages. */
+
+/* Hero: real photo background with a blue/green colour overlay. */
+.page-home .hero { position: relative; color: #fff; padding: 4.5rem 0; isolation: isolate; }
+.page-home .hero img.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.page-home .hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(120deg, rgba(20,38,95,.88), rgba(15,157,108,.62));
+}
+.page-home .hero h1, .page-home .hero p { color: #fff; }
+.page-home .hero .lead { font-size: 1.1rem; max-width: 34rem; }
+
+/* The hero search form sits on a frosted panel over the photo. */
+.page-home .hero .form {
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35); color: #fff;
+  max-width: 44rem;
+}
+.page-home .hero .form label { color: #fff; }
+.page-home .hero .form .field input,
+.page-home .hero .form .field select { background: #fff; color: var(--ink); }
+.page-home .hero .form .err { color: #ffe1a8; }
+
+/* Sample figures strip: big numbers in the service colours. */
+.page-home .strip .card h3 { font-size: 2rem; color: var(--green); }
+.page-home .strip .card:nth-child(2) h3 { color: var(--acc-plumbing); }
+.page-home .strip .card:nth-child(3) h3 { color: var(--orange); }
+.page-home .strip .card:nth-child(4) h3 { color: var(--acc-electrical); }
+.page-home .strip .card p { margin-bottom: 0; }
+
+/* Featured artisan cards line up their footers evenly. */
+.page-home .artisan-card { display: flex; flex-direction: column; }
+.page-home .artisan-card .row { margin-top: auto; }

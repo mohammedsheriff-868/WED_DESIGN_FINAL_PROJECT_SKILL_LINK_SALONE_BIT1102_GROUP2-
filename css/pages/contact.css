@@ -1,0 +1,7 @@
+/* Contact page styles - loaded only by contact.html. */
+
+/* Contact details stack neatly and keep placeholder labels inline. */
+.page-contact h2 { margin-top: 1.5rem; }
+.page-contact h2:first-of-type { margin-top: 0; }
+.page-contact form h2 { margin-bottom: 1rem; }
+.page-contact .btn { margin-top: .5rem; }

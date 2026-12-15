@@ -1,0 +1,11 @@
+/* Safety Tips page styles - loaded only by safety-tips.html. */
+
+/* Advice cards carry an amber top bar to signal "caution" content. */
+.page-safety .card { border-top: 6px solid var(--yellow); }
+.page-safety .card h3 { margin-top: .25rem; }
+
+/* Sample price table, scoped to this page. */
+.page-safety .table-simple { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.page-safety .table-simple th, .page-safety .table-simple td { text-align: left; padding: .7rem .9rem; border-bottom: 1px solid var(--line); }
+.page-safety .table-simple th { background: var(--bg); font-family: var(--font-head); }
+.page-safety .table-simple caption { text-align: left; padding-bottom: .5rem; }

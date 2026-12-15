@@ -1,0 +1,77 @@
+/* About page styles - loaded only by about.html.
+   All rules are scoped to .page-about so they cannot affect other pages. */
+
+/* Solution section: photo fills its column at the same height as the text. */
+.page-about .grid img { height: 100%; object-fit: cover; }
+
+/* Objective cards each carry a coloured top bar cycling through brand colours. */
+.page-about section:nth-of-type(3) .card:nth-child(1) { border-top: 6px solid var(--green); }
+.page-about section:nth-of-type(3) .card:nth-child(2) { border-top: 6px solid var(--blue-2); }
+.page-about section:nth-of-type(3) .card:nth-child(3) { border-top: 6px solid var(--orange); }
+.page-about section:nth-of-type(3) .card:nth-child(4) { border-top: 6px solid var(--yellow); }
+.page-about section:nth-of-type(3) .card:nth-child(5) { border-top: 6px solid var(--acc-plumbing); }
+.page-about section:nth-of-type(3) .card:nth-child(6) { border-top: 6px solid var(--acc-electrical); }
+
+/* ------------------------------------------------------------------ */
+/* Team photo                                                           */
+/* ------------------------------------------------------------------ */
+.page-about .team-photo-wrap {
+  margin: 1.5rem 0 2rem;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+
+/* The photo fills the full column width, capped at a portrait-friendly height
+   so it doesn't overwhelm the page on large screens. */
+.page-about .team-photo {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: top center; /* keeps faces in frame */
+  display: block;
+}
+
+/* Caption bar sits flush at the bottom of the image. */
+.page-about .team-photo-wrap figcaption {
+  background: rgba(20, 38, 95, 0.78);
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: .9rem;
+  padding: .6rem 1rem;
+  text-align: center;
+}
+
+/* ------------------------------------------------------------------ */
+/* Member cards below the photo                                         */
+/* ------------------------------------------------------------------ */
+.page-about .team-roles { margin-top: 1.5rem; }
+
+/* On wide screens 7 cards sit 3-3-1; nudge the lone last card to centre. */
+@media (min-width: 920px) {
+  .page-about .team-roles { grid-template-columns: repeat(3, 1fr); }
+  .page-about .team-roles .team-card:last-child {
+    grid-column: 2 / 3; /* centres in the middle slot of the third row */
+  }
+}
+
+/* Each initials badge uses the colour set via --svc on the element. */
+.page-about .team-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.1rem;
+  background: var(--svc, var(--blue-2));
+  margin: 0 auto .6rem;
+}
+
+.page-about .team-card h3 { margin-bottom: .2rem; font-size: 1rem; }
+.page-about .team-card p  { margin-bottom: 0; }
+
+/* Remove the now-unused placeholder note rule. */

@@ -1,0 +1,10 @@
+/* Saved artisans page styles - loaded only by saved.html. */
+
+/* Saved cards match the search results layout. */
+.page-saved .artisan-card { display: flex; flex-direction: column; }
+.page-saved .artisan-card .row { margin-top: auto; }
+
+/* Empty-list panel stays friendly and centred. */
+.page-saved #savedEmpty .btn { margin-top: .5rem; }
+.page-saved #savedEmpty h2 { color: var(--blue); }
+.page-saved #savedCount { margin-bottom: 1rem; }

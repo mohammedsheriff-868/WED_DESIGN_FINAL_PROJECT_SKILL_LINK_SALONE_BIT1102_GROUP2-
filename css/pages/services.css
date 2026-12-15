@@ -1,0 +1,11 @@
+/* Services page styles - loaded only by services.html. */
+
+/* Service cards fill the row height so their buttons align. */
+.page-services .svc-card { min-height: 100%; }
+.page-services .svc-card h3 { margin-top: .75rem; }
+.page-services .svc-card ul { padding-left: 1.2rem; }
+.page-services .svc-card li { margin-bottom: .3rem; }
+.page-services .svc-card .btn { margin-top: .5rem; }
+
+/* Give each card's icon badge its own accent colour as well as its top bar. */
+.page-services .svc-card .svc-icon { border: 2px solid var(--svc); }

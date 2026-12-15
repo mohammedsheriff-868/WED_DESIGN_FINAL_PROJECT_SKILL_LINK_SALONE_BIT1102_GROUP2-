@@ -1,0 +1,10 @@
+/* Tailoring service page styles - loaded only by service-tailoring.html. */
+
+/* Set this page's accent colour, used by headings, overlays and buttons. */
+body.svc-tailoring { --acc: var(--acc-tailoring); }
+
+/* Emerald glow behind the request button. */
+.page-tailoring .btn-2 { box-shadow: 0 8px 20px rgba(15, 157, 108, .35); }
+
+/* Gallery tiles keep a 4:3 crop on every screen size. */
+.page-tailoring .gallery img { aspect-ratio: 4 / 3; object-fit: cover; }

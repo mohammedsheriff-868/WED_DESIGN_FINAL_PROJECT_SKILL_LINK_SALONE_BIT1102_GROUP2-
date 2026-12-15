@@ -1,0 +1,12 @@
+/* How It Works page styles - loaded only by how-it-works.html. */
+
+/* Step numbers here use the blue-to-green brand gradient, unlike the home
+   preview cards, which use the orange-to-yellow gradient. */
+.page-how .step-num { background: linear-gradient(120deg, var(--blue-2), var(--green)); color: #fff; }
+
+/* Card lists of extra detail stay compact. */
+.page-how .card p { margin-bottom: 0; }
+.page-how .alert { margin: 1.5rem 0; }
+
+/* The artisan CTA follows the section rhythm, not the card grid. */
+.page-how .btn { margin-top: 1rem; }

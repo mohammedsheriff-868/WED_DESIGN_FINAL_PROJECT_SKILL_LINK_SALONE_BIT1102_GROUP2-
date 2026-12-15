@@ -1,0 +1,216 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - SkillLink Salone</title>
+  <meta name="description" content="Why SkillLink Salone exists: the problem, our solution and our objectives.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages/about.css">
+</head>
+<body class="page-about" data-page="about">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+    <button class="burger" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li><a href="services.html" data-nav="services">Services</a></li>
+        <li><a href="find-artisan.html" data-nav="find">Find an Artisan</a></li>
+        <li><a href="join.html" data-nav="join">Join</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Inner-page header image with overlay, plus breadcrumbs. -->
+  <header class="page-hero">
+    <img class="ph-bg" src="images/header-about.jpg" alt="Stacks of natural wood blocks, a raw material used by local artisans" loading="lazy" decoding="async">
+    <div class="wrap page-hero-text">
+      <h1>About SkillLink Salone</h1>
+      <p>A simple, data-light directory that connects Sierra Leonean households with skilled local artisans.</p>
+    </div>
+  </header>
+  <nav class="crumbs wrap" aria-label="Breadcrumb">
+    <ol><li><a href="index.html">Home</a></li><li aria-current="page">About</li></ol>
+  </nav>
+
+  <!-- The problem we are designing for. -->
+  <section>
+    <div class="wrap">
+      <h2>The problem</h2>
+      <p>When a pipe bursts or a uniform needs finishing before school resumes, most people in Sierra Leone find an artisan by asking a neighbour, calling around, or waiting at a workshop. Word of mouth works, but it is slow, it depends on who you happen to know, and there is no easy way to compare prices or skills. Skilled artisans in Bo, Kenema or Kono also lose work simply because customers outside their street cannot find them.</p>
+      <div class="alert reveal">
+        <p><strong>Design constraint:</strong> most of our visitors use entry-level Android phones and pay for data by the megabyte. Every page here is plain HTML, CSS and JavaScript with compressed photos, so it loads quickly and cheaply.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The solution. -->
+  <section class="strip">
+    <div class="wrap grid grid-2">
+      <div>
+        <h2>Our solution</h2>
+        <p>SkillLink Salone is a searchable directory, not an app or a booking platform with fees. Artisans apply once, we list their skills, district and price guide, and customers contact them directly by WhatsApp or phone call. Nothing is hidden behind a login.</p>
+        <ul>
+          <li>Search by service and district, including Western Area, Bo and Kenema.</li>
+          <li>Every profile shows skills, experience and a plain-language price guide.</li>
+          <li>Visitors can save favourites on their own phone, with no account.</li>
+        </ul>
+      </div>
+      <img class="img-full reveal" src="images/hero.jpg" alt="Street scene with buildings and people, the communities the directory serves" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <!-- Objectives. -->
+  <section>
+    <div class="wrap">
+      <h2>Objectives</h2>
+      <div class="grid grid-3">
+        <article class="card reveal"><h3>Connect</h3><p class="muted">Make it possible to find a vetted electrician, plumber, carpenter or tailor in minutes, not days.</p></article>
+        <article class="card reveal"><h3>Include</h3><p class="muted">Give artisans a free listing so small workshops gain visibility beyond their own street.</p></article>
+        <article class="card reveal"><h3>Protect</h3><p class="muted">Publish clear safety, pricing and payment guidance so customers hire with confidence.</p></article>
+        <article class="card reveal"><h3>Stay light</h3><p class="muted">Keep pages under a small data budget so the site works on slow 3G connections.</p></article>
+        <article class="card reveal"><h3>Be honest</h3><p class="muted">Label sample listings and placeholder numbers clearly. No invented reviews or claims.</p></article>
+        <article class="card reveal"><h3>Grow carefully</h3><p class="muted">Add districts and trades one at a time, only when listings can be checked.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team: real group photo, Group 3. -->
+  <section class="strip">
+    <div class="wrap">
+      <h2>Meet the team &mdash; Group 3</h2>
+      <p class="muted">We are <strong>Group 3</strong>, Web Design students who built SkillLink Salone as our final-year capstone project.</p>
+
+      <!-- Full-width group photo -->
+      <figure class="team-photo-wrap reveal">
+        <img
+          src="images/team-group3.jpg"
+          alt="The seven members of Group 3 standing together outside their university building in Freetown"
+          loading="lazy"
+          decoding="async"
+          class="team-photo">
+        <figcaption>Group 3 &mdash; SkillLink Salone project team, Freetown</figcaption>
+      </figure>
+
+      <!-- Individual member cards with real names -->
+      <div class="grid grid-3 team-roles">
+
+        <article class="card center reveal team-card">
+          <div class="avatar team-avatar" style="--svc:var(--acc-electrical)">AB</div>
+          <h3>Abubakar Bah</h3>
+          <p class="muted">Project Lead &amp; Content Strategy</p>
+        </article>
+
+        <article class="card center reveal team-card">
+          <div class="avatar team-avatar" style="--svc:var(--acc-plumbing)">MS</div>
+          <h3>Mohamed Sheriff</h3>
+          <p class="muted">UI Design &amp; Stylesheet Architecture</p>
+        </article>
+
+        <article class="card center reveal team-card">
+          <div class="avatar team-avatar" style="--svc:var(--acc-carpentry)">JP</div>
+          <h3>Josephus Paris</h3>
+          <p class="muted">JavaScript &amp; Form Validation</p>
+        </article>
+
+        <article class="card center reveal team-card">
+          <div class="avatar team-avatar" style="--svc:var(--acc-tailoring)">SK</div>
+          <h3>Saidu Kamara</h3>
+          <p class="muted">Artisan Data &amp; Research</p>
+        </article>
+
+        <article class="card center reveal team-card">
+          <div class="avatar team-avatar" style="--svc:var(--blue-2)">ST</div>
+          <h3>Solomon George Tucker</h3>
+          <p class="muted">Accessibility &amp; Testing</p>
+        </article>
+
+        <article class="card center reveal team-card">
+          <div class="avatar team-avatar" style="--svc:var(--orange)">MB</div>
+          <h3>Micheal Bangura</h3>
+          <p class="muted">Photography &amp; Image Production</p>
+        </article>
+
+        <article class="card center reveal team-card">
+          <div class="avatar team-avatar" style="--svc:var(--green)">HM</div>
+          <h3>Henry Melvin Manning</h3>
+          <p class="muted">Documentation &amp; Presentation</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>See it in action</h2>
+        <p>Browse the sample listings, or read how the service works end to end.</p>
+        <a class="btn" href="find-artisan.html">Find an artisan</a>
+        <a class="btn btn-2" href="how-it-works.html">How it works</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand light" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+      <p>Connecting households, students and small businesses in Sierra Leone with trusted local artisans.</p>
+      <p class="sample-note">Student project: listings, prices, ratings and phone numbers are sample data.</p>
+    </div>
+    <nav aria-label="Services footer">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">All services</a></li>
+        <li><a href="service-electrical.html">Electrical</a></li>
+        <li><a href="service-plumbing.html">Plumbing</a></li>
+        <li><a href="service-carpentry.html">Carpentry</a></li>
+        <li><a href="service-tailoring.html">Tailoring</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Learn footer">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="safety-tips.html">Safety tips</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Artisan footer">
+      <h4>For artisans</h4>
+      <ul>
+        <li><a href="join.html">Join as an artisan</a></li>
+        <li><a href="find-artisan.html">Find an artisan</a></li>
+        <li><a href="saved.html">Saved artisans</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-note">
+    <p>Built with HTML, CSS and JavaScript only. Photos are used under the Unsplash License; see the <a href="images/credits.md">photo credits</a>.</p>
+    <p>&copy; <span id="year"></span> SkillLink Salone, final year web design project.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><img src="images/icon-arrow-up.jpg" alt="" width="20" height="20"></button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

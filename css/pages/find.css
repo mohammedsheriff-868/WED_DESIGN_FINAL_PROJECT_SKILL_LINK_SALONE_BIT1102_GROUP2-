@@ -1,0 +1,15 @@
+/* Find an Artisan page styles - loaded only by find-artisan.html. */
+
+/* Filters panel sits tight above the results. */
+.page-find .form { margin-bottom: 1.5rem; }
+.page-find .form .field { margin-bottom: 0; }
+@media (min-width: 640px) { .page-find .form .btn { margin-top: 1.4rem; } }
+
+/* Result heading and cards spacing. */
+.page-find #count { margin-bottom: 1.2rem; }
+.page-find .artisan-card { display: flex; flex-direction: column; }
+.page-find .artisan-card .row { margin-top: auto; }
+
+/* The no-results panel is calm but clearly actionable. */
+.page-find #noResults h2 { color: var(--blue); }
+.page-find #noResults .btn { margin-top: .5rem; }

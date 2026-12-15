@@ -1,0 +1,7 @@
+/* Custom 404 page styles - loaded only by 404.html. */
+
+/* Recovery cards lead with the orange accent so they read as actions. */
+.page-404 .card { border-top: 6px solid var(--orange); }
+.page-404 .card p { margin-bottom: 0; }
+.page-404 .btn { margin-top: 1rem; }
+.page-404 h2 { margin-bottom: 1.2rem; }
