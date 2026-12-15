@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artisan profile - SkillLink Salone</title>
+  <meta name="description" content="A sample artisan profile on SkillLink Salone, with skills, work gallery, WhatsApp contact and a request form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages/profile.css">
+</head>
+<!-- One profile template: js/main.js fills every element below from ?id= in
+     the address bar, so all sample artisans share this single page. -->
+<body class="page-profile" data-page="find">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+    <button class="burger" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li><a href="services.html" data-nav="services">Services</a></li>
+        <li><a href="find-artisan.html" data-nav="find">Find an Artisan</a></li>
+        <li><a href="join.html" data-nav="join">Join</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <header class="page-hero">
+    <img class="ph-bg" src="images/hero.jpg" alt="Street scene in Sierra Leone" loading="lazy" decoding="async">
+    <div class="wrap page-hero-text">
+      <h1 id="pHeading">Artisan profile</h1>
+      <p id="pService">Service</p>
+    </div>
+  </header>
+  <nav class="crumbs wrap" aria-label="Breadcrumb">
+    <ol><li><a href="index.html">Home</a></li><li><a href="find-artisan.html">Find an Artisan</a></li><li aria-current="page" id="pCrumbs">Profile</li></ol>
+  </nav>
+
+  <section>
+    <div class="wrap grid grid-2">
+
+      <!-- Left column: everything the JS fills from the data file. -->
+      <div>
+        <a class="back-link" href="find-artisan.html">&larr; Back to search results</a>
+        <h2 id="pName">Artisan name</h2>
+        <p class="muted" id="pPlace">Town, District</p>
+        <p><strong id="pYears">Years of experience</strong> &middot; <span id="pRate">Price guide</span> <span class="sample-note">sample data</span></p>
+        <h3>Skills</h3>
+        <ul class="chips" id="pSkills"></ul>
+        <h3>About this artisan</h3>
+        <p id="pBio">Profile text.</p>
+        <h3>Contact</h3>
+        <p>Phone: <span id="pPhone">+232 00 000 000</span> <span class="sample-note">placeholder number</span></p>
+        <div class="row">
+          <!-- WhatsApp opens a chat using the marked sample number. -->
+          <a class="btn btn-2" id="waBtn" href="https://wa.me/232760000001" rel="noopener">Chat on WhatsApp</a>
+          <button type="button" class="btn btn-ghost save-btn" data-save="a1" aria-pressed="false">&#9825; Save</button>
+        </div>
+        <p class="muted">The save button keeps favourites on your own phone, using your browser's local storage.</p>
+      </div>
+
+      <!-- Right column: sample work gallery, images lazy-loaded. -->
+      <div>
+        <h3>Work gallery</h3>
+        <div class="grid gallery" id="pGallery"></div>
+        <p class="muted"><span class="sample-note">Sample photos</span> Gallery images stand in for real work photos until verified listings are collected.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Request form: prefilled with this artisan, with an editable summary. -->
+  <section class="strip">
+    <div class="wrap">
+      <h2>Request this artisan</h2>
+      <p class="muted">Fill in your details. The request summary is prefilled for you and you can edit it freely before sending.</p>
+      <form class="form" name="artisan-request" method="POST" action="/" data-netlify="true" data-validate novalidate>
+        <input type="hidden" name="form-name" value="artisan-request">
+        <div class="grid grid-2">
+          <div class="field">
+            <label for="rName">Your name</label>
+            <input id="rName" name="full_name" type="text" required data-label="Your name" autocomplete="name">
+            <p class="err" id="rName-error"></p>
+          </div>
+          <div class="field">
+            <label for="rPhone">Your phone number</label>
+            <input id="rPhone" name="phone" type="tel" required data-phone="sl" data-label="Your phone number" placeholder="+232 76 123456" autocomplete="tel">
+            <p class="hint">Sierra Leone format, for example +232 76 123456.</p>
+            <p class="err" id="rPhone-error"></p>
+          </div>
+          <div class="field">
+            <label for="reqService">Service needed</label>
+            <select id="reqService" name="service" required data-label="Service">
+              <option value="electrical">Electrical</option>
+              <option value="plumbing">Plumbing</option>
+              <option value="carpentry">Carpentry</option>
+              <option value="tailoring">Tailoring</option>
+            </select>
+            <p class="err" id="reqService-error"></p>
+          </div>
+          <div class="field">
+            <label for="reqArtisan">Artisan</label>
+            <input id="reqArtisan" name="artisan" type="text" readonly>
+            <p class="hint">Filled in from the profile you are viewing.</p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="reqSummary">Request summary (editable)</label>
+          <textarea id="reqSummary" name="summary" required data-label="Request summary" data-min="20" data-max="600" placeholder="Describe the job, where you are, and when you need it."></textarea>
+          <p class="hint">Between 20 and 600 characters. Edit the text as you like; it is sent exactly as you write it.</p>
+          <p class="err" id="reqSummary-error"></p>
+        </div>
+        <button class="btn" type="submit">Send request</button>
+      </form>
+      <p><a class="back-link" href="find-artisan.html">&larr; Back to search results</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand light" href="index.html"><span class="brand-mark" aria-hidden="true">SL</span>SkillLink <em>Salone</em></a>
+      <p>Connecting households, students and small businesses in Sierra Leone with trusted local artisans.</p>
+      <p class="sample-note">Student project: listings, prices, ratings and phone numbers are sample data.</p>
+    </div>
+    <nav aria-label="Services footer">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">All services</a></li>
+        <li><a href="service-electrical.html">Electrical</a></li>
+        <li><a href="service-plumbing.html">Plumbing</a></li>
+        <li><a href="service-carpentry.html">Carpentry</a></li>
+        <li><a href="service-tailoring.html">Tailoring</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Learn footer">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="safety-tips.html">Safety tips</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Artisan footer">
+      <h4>For artisans</h4>
+      <ul>
+        <li><a href="join.html">Join as an artisan</a></li>
+        <li><a href="find-artisan.html">Find an artisan</a></li>
+        <li><a href="saved.html">Saved artisans</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-note">
+    <p>Built with HTML, CSS and JavaScript only. Photos are used under the Unsplash License; see the <a href="images/credits.md">photo credits</a>.</p>
+    <p>&copy; <span id="year"></span> SkillLink Salone, final year web design project.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><img src="images/icon-arrow-up.jpg" alt="" width="20" height="20"></button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
